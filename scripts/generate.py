@@ -386,7 +386,7 @@ filterList('vq', 'vcount', '.vsec', '个村');
                               '了解恩平冯氏族谱在线查阅站、1995 年重修版的来源、村庄更新资料及更正方式。', url='/about/'))
 
     # ---------- 404 ----------
-    w('404.html', page('没有这一页', '<div class="wrap"><section class="block"><h2>没有这一页</h2><p>回到<a href="/">恩平首页</a>重新查找。</p></section></div>', '返回恩平冯氏族谱首页重新查找。', index=False))
+    w('404.html', page('未找到该页面', '<div class="wrap"><section class="block"><h2>未找到该页面</h2><p>这一页不存在，可能已经移动，或者地址写错了。</p><p><a href="/">回到恩平首页</a> · <a href="https://fengshizupu.com/">前往冯氏族谱主站</a></p></section></div>', '这一页不存在或已经移动。回到恩平首页重新查找，或前往冯氏族谱主站。', index=False))
 
     # ---------- sitemap ----------
     urls = ['/', '/toc.html', '/villages.html', '/buy.html', '/about/'] + [f'/branch/{b["id"]}.html' for b in branches] + edition_urls
